@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio de Darlyn</title>
+    <meta
+      name="description"
+      content="Portafolio personal de Darlyn - Desarrollador creativo y creador digital"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise-overlay"></div>
+    <div class="cursor-glow"></div>
+
+    <header class="nav">
+      <div class="nav__logo">
+        <span class="nav__badge"></span>
+        <span class="nav__text">Darlyn</span>
+      </div>
+      <nav class="nav__links">
+        <a href="#hero">Inicio</a>
+        <a href="#about">Sobre mí</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <a
+        href="cv-darlyn.html"
+        class="nav__btn"
+        id="nav-cta"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Descargar CV
+      </a>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="section hero">
+        <div class="hero__bg-gradient"></div>
+        <div class="hero__parallax">
+          <div class="hero__orb orb--one"></div>
+          <div class="hero__orb orb--two"></div>
+          <div class="hero__orb orb--three"></div>
+        </div>
+
+        <div class="hero__inner">
+          <div class="hero__left">
+            <p class="hero__eyebrow">Desarrollador creativo · Creador digital</p>
+            <h1 class="hero__title">
+              <span class="hero__title-line">Hola, soy</span>
+              <span class="hero__title-accent">Darlyn</span>
+            </h1>
+            <p class="hero__subtitle">
+              <span class="hero__subtitle-main">
+                Desarrollador creativo y creador digital
+              </span>
+              <span class="hero__subtitle-sub">
+                Diseño experiencias digitales inmersivas con foco en
+                interactividad, 3D, y estética futurista.
+              </span>
+            </p>
+
+            <div class="hero__cta-group">
+              <button class="btn btn--primary" id="hero-cta">
+                Explora mi trabajo
+              </button>
+              <button class="btn btn--ghost" id="hero-secondary">
+                Ver proyectos destacados
+              </button>
+            </div>
+
+            <div class="hero__meta">
+              <div class="hero__meta-item">
+                <span class="hero__meta-value" data-counter="6">0</span>
+                <span class="hero__meta-label">Proyectos completados</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-value" data-counter="6">0</span>
+                <span class="hero__meta-label">Meses de experiencia</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-value" data-counter="12">0</span>
+                <span class="hero__meta-label">Tecnologías clave</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__right">
+            <div class="hero__card" data-tilt>
+              <div class="hero__card-inner">
+                <div class="hero__avatar-ring">
+                  <div class="hero__avatar-orbit"></div>
+                  <div class="hero__avatar-glow"></div>
+                  <div class="hero__avatar">
+                    <div class="hero__avatar-gradient"></div>
+                    <span class="hero__avatar-initial">D</span>
+                  </div>
+                </div>
+
+                <div class="hero__chip hero__chip--top-left">
+                  <span class="chip-label">3D en tiempo real</span>
+                  <span class="chip-dot"></span>
+                </div>
+                <div class="hero__chip hero__chip--top-right">
+                  <span class="chip-label">Interfaces inmersivas</span>
+                  <span class="chip-dot"></span>
+                </div>
+
+                <div class="hero__floating-tag hero__floating-tag--primary">
+                  <span class="tag-dot"></span>
+                  <span class="tag-label">Experiencias web</span>
+                </div>
+                <div class="hero__floating-tag hero__floating-tag--secondary">
+                  <span class="tag-dot"></span>
+                  <span class="tag-label">Código creativo</span>
+                </div>
+
+                <div class="hero__abstract-cube">
+                  <span class="cube-face cube-face--front"></span>
+                  <span class="cube-face cube-face--back"></span>
+                  <span class="cube-face cube-face--left"></span>
+                  <span class="cube-face cube-face--right"></span>
+                  <span class="cube-face cube-face--top"></span>
+                  <span class="cube-face cube-face--bottom"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__scroll-indicator">
+          <span class="scroll-line"></span>
+          <span class="scroll-label">Scroll para explorar</span>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section section--padded">
+        <div class="section__header">
+          <p class="section__eyebrow">Sobre mí</p>
+          <h2 class="section__title">Combinando código, diseño y narrativa</h2>
+          <p class="section__subtitle">
+            Creo interfaces que se sienten vivas: experiencias digitales que
+            mezclan tecnología, arte y emoción.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="about__card glass" data-observe>
+            <div class="about__avatar-wrapper">
+              <div class="about__avatar-frame">
+                <div class="about__avatar-light"></div>
+                <div class="about__avatar-shape"></div>
+              </div>
+            </div>
+            <div class="about__content">
+              <h3>¿Quién soy?</h3>
+              <p>
+                Soy Darlyn, un desarrollador creativo enfocado en construir
+                experiencias web inmersivas con un fuerte enfoque en
+                animaciones, 3D, y diseño de interfaces futuristas. Me gusta
+                transformar ideas en productos digitales memorables.
+              </p>
+              <p>
+                Disfruto experimentar con tecnologías modernas de frontend,
+                micro interacciones y narrativas visuales para crear sitios que
+                no solo se ven bien, sino que se sienten increíbles de usar.
+              </p>
+            </div>
+          </article>
+
+          <aside class="about__stats" data-observe>
+            <div class="about__stats-grid">
+              <div class="stat-card glass">
+                <span class="stat-label">Proyectos creativos</span>
+                <span class="stat-value" data-counter="6">0</span>
+                <span class="stat-tag">Web y experiencias visuales</span>
+              </div>
+              <div class="stat-card glass">
+                <span class="stat-label">Stack principal</span>
+                <span class="stat-value stat-value--text">JS · TS · WebGL</span>
+                <span class="stat-tag">React · Three.js · GSAP</span>
+              </div>
+              <div class="stat-card glass">
+                <span class="stat-label">Tiempo aprendiendo</span>
+                <span class="stat-value" data-counter="6">0</span>
+                <span class="stat-tag">Meses construyendo en web</span>
+              </div>
+              <div class="stat-card glass">
+                <span class="stat-label">Colaboraciones</span>
+                <span class="stat-value" data-counter="0">0</span>
+                <span class="stat-tag">Por ahora proyectos personales</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section section--padded section--alt">
+        <div class="section__header">
+          <p class="section__eyebrow">Habilidades</p>
+          <h2 class="section__title">Lo que puedo crear contigo</h2>
+          <p class="section__subtitle">
+            Desde interfaces pulidas hasta experiencias interactivas
+            tridimensionales, combino tecnología y diseño para construir
+            productos con una estética premium.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card glass" data-tilt data-observe>
+            <div class="skill-card__icon">
+              <span class="icon-orb icon-orb--blue"></span>
+            </div>
+            <h3>Desarrollo web</h3>
+            <p>
+              Sitios y aplicaciones web modernos con animaciones fluidas,
+              rendimiento optimizado y arquitectura escalable.
+            </p>
+            <ul class="skill-card__tags">
+              <li>React / Next</li>
+              <li>SPA / Páginas de destino</li>
+              <li>Microinteracciones</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass" data-tilt data-observe>
+            <div class="skill-card__icon">
+              <span class="icon-orb icon-orb--purple"></span>
+            </div>
+            <h3>Programación</h3>
+            <p>
+              Desarrollo con foco en arquitectura limpia, patrones modernos y
+              soluciones eficientes orientadas a producto.
+            </p>
+            <ul class="skill-card__tags">
+              <li>JavaScript / TypeScript</li>
+              <li>Node.js</li>
+              <li>APIs · Integraciones</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass" data-tilt data-observe>
+            <div class="skill-card__icon">
+              <span class="icon-orb icon-orb--cyan"></span>
+            </div>
+            <h3>Experiencias visuales 3D</h3>
+            <p>
+              Experiencias web tridimensionales, visuales interactivos y escenas
+              3D pensadas para navegación y narrativa digital.
+            </p>
+            <ul class="skill-card__tags">
+              <li>Three.js / WebGL</li>
+              <li>Animaciones 3D</li>
+              <li>Experiencias inmersivas</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass" data-tilt data-observe>
+            <div class="skill-card__icon">
+              <span class="icon-orb icon-orb--magenta"></span>
+            </div>
+            <h3>Diseño UI / UX</h3>
+            <p>
+              Interfaces limpias, jerarquía visual clara y flujos pensados para
+              una experiencia intuitiva y memorable.
+            </p>
+            <ul class="skill-card__tags">
+              <li>Wireframes</li>
+              <li>Design Systems</li>
+              <li>Prototipado</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass" data-tilt data-observe>
+            <div class="skill-card__icon">
+              <span class="icon-orb icon-orb--teal"></span>
+            </div>
+            <h3>Proyectos creativos</h3>
+            <p>
+              Conceptos experimentales, visuales generativos y piezas
+              interactivas para marcas y proyectos personales.
+            </p>
+            <ul class="skill-card__tags">
+              <li>Arte generativo</li>
+              <li>Instalaciones digitales</li>
+              <li>Narrativa</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section section--padded">
+        <div class="section__header">
+          <p class="section__eyebrow">Proyectos</p>
+          <h2 class="section__title">Experiencias que cuentan historias</h2>
+          <p class="section__subtitle">
+            Una selección de proyectos que combinan estética, narrativa y
+            tecnología para crear momentos digitales memorables.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <article class="project-card glass" data-observe data-tilt>
+            <div class="project-card__preview project-card__preview--a">
+              <div class="project-card__layer"></div>
+            </div>
+            <div class="project-card__content">
+              <h3>Calculadora Moderna</h3>
+              <p>
+                Calculadora web moderna con historial de operaciones, diseño
+                limpio y una experiencia de uso clara y directa.
+              </p>
+              <div class="project-card__meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a
+                class="btn btn--ghost btn--small"
+                href="https://diazdarlyng887-stack.github.io/Calculadora/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ver proyecto
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card glass" data-observe data-tilt>
+            <div class="project-card__preview project-card__preview--b">
+              <div class="project-card__layer"></div>
+            </div>
+            <div class="project-card__content">
+              <h3>Adidas F50 · Página promocional</h3>
+              <p>
+                Página promocional inspirada en las Adidas F50, con narrativa de
+                producto, métricas de rendimiento y un estilo visual de alto nivel.
+              </p>
+              <div class="project-card__meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a
+                class="btn btn--ghost btn--small"
+                href="https://diazdarlyng887-stack.github.io/F50/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ver proyecto
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card glass" data-observe data-tilt>
+            <div class="project-card__preview project-card__preview--c">
+              <div class="project-card__layer"></div>
+            </div>
+            <div class="project-card__content">
+              <h3>MP3 DGTLW · Aura Music</h3>
+              <p>
+                Reproductor musical con estética de plataforma musical exclusiva, gestión
+                de perfiles y una interfaz oscura moderna orientada a la
+                experiencia.
+              </p>
+              <div class="project-card__meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a
+                class="btn btn--ghost btn--small"
+                href="https://diazdarlyng887-stack.github.io/mp3/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ver proyecto
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card glass" data-observe data-tilt>
+            <div class="project-card__preview project-card__preview--a">
+              <div class="project-card__layer"></div>
+            </div>
+            <div class="project-card__content">
+              <h3>Misión Corazón</h3>
+              <p>
+                Experiencia interactiva romántica donde el usuario atrapa
+                corazones contra reloj, con mensajes y detalles pensados para
+                crear un momento especial.
+              </p>
+              <div class="project-card__meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a
+                class="btn btn--ghost btn--small"
+                href="https://diazdarlyng887-stack.github.io/Para-mi-amorcitoo/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ver proyecto
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section--padded section--alt">
+        <div class="section__header">
+          <p class="section__eyebrow">Contacto</p>
+          <h2 class="section__title">Construyamos algo increíble</h2>
+          <p class="section__subtitle">
+            ¿Tienes una idea, proyecto o colaboración en mente? Me encantaría
+            escucharla y explorar cómo podemos llevarla a otro nivel.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <form class="contact__form glass" autocomplete="off">
+            <div class="input-group">
+              <label for="name">Nombre</label>
+              <div class="input-wrapper">
+                <input id="name" type="text" placeholder="Tu nombre" />
+                <span class="input-glow"></span>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="email">Email</label>
+              <div class="input-wrapper">
+                <input
+                  id="email"
+                  type="email"
+                  placeholder="tu@email.com"
+                />
+                <span class="input-glow"></span>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="message">Mensaje</label>
+              <div class="input-wrapper">
+                <textarea
+                  id="message"
+                  rows="4"
+                  placeholder="Cuéntame sobre tu proyecto o idea..."
+                ></textarea>
+                <span class="input-glow"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar mensaje
+            </button>
+          </form>
+
+          <aside class="contact__info" data-observe>
+            <div class="contact__card glass">
+              <h3>Conectemos</h3>
+              <p>
+                Estoy abierto a proyectos freelance, colaboraciones creativas y
+                oportunidades a largo plazo.
+              </p>
+
+              <div class="contact__details">
+                <a href="mailto:darliingpenaa@gmail.com" class="contact__link">
+                  <span class="contact__link-label">Email</span>
+                  <span class="contact__link-value">darliingpenaa@gmail.com</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/digital_waverd/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="contact__link"
+                >
+                  <span class="contact__link-label">Instagram</span>
+                  <span class="contact__link-value">@digital_waverd</span>
+                </a>
+                <a
+                  href="https://github.com/diazdarlyng887-stack"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="contact__link"
+                >
+                  <span class="contact__link-label">GitHub</span>
+                  <span class="contact__link-value">@diazdarlyng887-stack</span>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__divider">
+        <span class="footer__line footer__line--left"></span>
+        <span class="footer__dot"></span>
+        <span class="footer__line footer__line--right"></span>
+      </div>
+      <div class="footer__inner">
+        <p class="footer__text">
+          © <span id="year"></span> Darlyn · Creado con intención.
+        </p>
+        <div class="footer__social">
+          <a
+            class="icon-btn"
+            aria-label="GitHub"
+            href="https://github.com/diazdarlyng887-stack"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="icon-circle"></span>
+          </a>
+          <a
+            class="icon-btn"
+            aria-label="Instagram"
+            href="https://www.instagram.com/digital_waverd/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="icon-circle"></span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

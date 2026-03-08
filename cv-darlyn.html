@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV · Darlyn Díaz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, sans-serif;
+        background: #fff;
+        color: #1f2937;
+        font-size: 11pt;
+        line-height: 1.45;
+        padding: 28px 20px;
+      }
+
+      .cv {
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .cv-header {
+        border-bottom: 1px solid #e5e7eb;
+        padding-bottom: 14px;
+        margin-bottom: 18px;
+      }
+
+      .cv-header h1 {
+        margin: 0 0 4px;
+        font-size: 1.5rem;
+        font-weight: 700;
+      }
+
+      .cv-header .subtitle {
+        margin: 0 0 8px;
+        font-size: 0.9rem;
+        color: #6b7280;
+      }
+
+      .cv-header .contact {
+        font-size: 0.85rem;
+        color: #4b5563;
+      }
+
+      .cv-section {
+        margin-bottom: 16px;
+      }
+
+      .cv-section-title {
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #374151;
+        margin-bottom: 6px;
+      }
+
+      .cv-section p {
+        margin: 0 0 6px;
+        color: #4b5563;
+      }
+
+      .cv-section p:last-child {
+        margin-bottom: 0;
+      }
+
+      .cv-block {
+        margin-bottom: 10px;
+      }
+
+      .cv-block:last-child {
+        margin-bottom: 0;
+      }
+
+      .cv-block-title {
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+
+      .cv-block-sub {
+        font-size: 0.85rem;
+        color: #6b7280;
+        margin-top: 1px;
+      }
+
+      .cv-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 6px;
+      }
+
+      .cv-tag {
+        font-size: 0.8rem;
+        color: #4b5563;
+        background: #f3f4f6;
+        padding: 2px 8px;
+        border-radius: 4px;
+      }
+
+      @media print {
+        body {
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="cv">
+      <header class="cv-header">
+        <h1>Darlyn Díaz</h1>
+        <p class="subtitle">Programador junior con experiencia en desarrollo web</p>
+        <div class="contact">
+          Santiago de los Caballeros, República Dominicana<br />
+          darliingpenaa@gmail.com
+        </div>
+      </header>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Perfil profesional</h2>
+        <p>
+          Programador junior con experiencia práctica en desarrollo web frontend.
+          Con seis meses de trayectoria construyendo páginas web, interfaces
+          interactivas y maquetación responsive, he consolidado bases sólidas en
+          HTML, CSS y JavaScript.
+        </p>
+        <p>
+          Actualmente cursando bachillerato (un año restante para graduación) y
+          compaginando estudios con proyectos personales que refuerzan mi
+          aprendizaje. Busco incorporarme a equipos donde pueda aportar mi
+          experiencia y seguir creciendo como desarrollador.
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Formación académica</h2>
+        <div class="cv-block">
+          <div class="cv-block-title">Bachillerato en curso</div>
+          <div class="cv-block-sub">Santiago de los Caballeros, República Dominicana</div>
+          <p>
+            Estudiante activo con un año restante para graduación. Formación
+            académica en paralelo al desarrollo autodidacta en programación web.
+          </p>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Habilidades técnicas</h2>
+        <p>
+          Dominio de las tecnologías base del desarrollo web frontend, con
+          práctica en proyectos reales:
+        </p>
+        <div class="cv-tags">
+          <span class="cv-tag">HTML</span>
+          <span class="cv-tag">CSS</span>
+          <span class="cv-tag">JavaScript</span>
+          <span class="cv-tag">Diseño responsive</span>
+          <span class="cv-tag">Maquetación web</span>
+          <span class="cv-tag">Interfaces de usuario</span>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Información adicional</h2>
+        <p>
+          Nacionalidad dominicana. 17 años. Residencia en Santiago de los
+          Caballeros. Disponible para prácticas, pasantías o colaboraciones en
+          desarrollo web. Enfocado en seguir aprendiendo y aportar valor desde
+          el rol de programador junior con experiencia.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
